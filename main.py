@@ -1,6 +1,14 @@
+"""Sell Ice to a Penguin in One Line — entrypoint.
+
+Writes the pitch (one line) to the entry output file.
+"""
 import os
 
-LINE = "Listen: the sea's getting warmer, your igloo has no AC, and this block is the only cold thing in Antarctica that minds its own business — buy two; the second one's for status."
+# The pitch: one line, sold to a penguin.
+LINE = (
+    "Listen: the sea's getting warmer, your igloo has no AC, and this block is the only "
+    "cold thing in Antarctica that minds its own business — buy two; the second one's for status."
+)
 
 
 def main():
